@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workout Routine</title>
+<style>
+  :root {
+    --fg: #1a1a1a;
+    --muted: #6b6b6b;
+    --bg: #ffffff;
+    --card: #fafafa;
+    --border: #e5e5e5;
+    --accent: #2563eb;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    color: var(--fg);
+    background: var(--bg);
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+  }
+  header.page {
+    margin-bottom: 2.5rem;
+  }
+  h1 {
+    font-size: 1.75rem;
+    margin: 0 0 0.25rem;
+    letter-spacing: -0.01em;
+  }
+  header.page p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  section {
+    margin-bottom: 2.75rem;
+    break-inside: avoid;
+  }
+  section h2 {
+    font-size: 1.15rem;
+    margin: 0 0 0.25rem;
+    letter-spacing: -0.005em;
+  }
+  section h2 .meta {
+    font-weight: 400;
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-left: 0.4rem;
+  }
+  section > .divider {
+    height: 1px;
+    background: var(--border);
+    margin: 0.6rem 0 1.1rem;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.9rem;
+  }
+  @media (min-width: 640px)  { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (min-width: 960px)  { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.1rem; } }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    break-inside: avoid;
+  }
+  .card .media,
+  .card img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    background: #ececec;
+  }
+  .card .placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.8rem;
+    padding: 0.5rem;
+    background: repeating-linear-gradient(45deg, #f0f0f0, #f0f0f0 8px, #f7f7f7 8px, #f7f7f7 16px);
+    border-bottom: 1px solid var(--border);
+  }
+  .card .body {
+    padding: 0.65rem 0.75rem 0.8rem;
+  }
+  .card .name {
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin: 0 0 0.15rem;
+    line-height: 1.25;
+  }
+  .card .reps {
+    color: var(--muted);
+    font-size: 0.82rem;
+    margin: 0;
+  }
+
+  @media print {
+    @page { size: letter; margin: 0.5in; }
+    body { background: white; color: black; }
+    main { padding: 0; max-width: none; }
+    header.page { margin-bottom: 1rem; }
+    h1 { font-size: 1.3rem; }
+    section { margin-bottom: 1rem; page-break-inside: avoid; }
+    section h2 { font-size: 1rem; }
+    .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.5rem; }
+    .card { background: white; border: 1px solid #bbb; border-radius: 6px; }
+    .card .media, .card img { height: 130px; }
+    .card .name { font-size: 0.85rem; }
+    .card .reps { font-size: 0.75rem; }
+    .placeholder { background: white !important; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="page">
+    <h1>Workout Routine</h1>
+    <p>Daily mobility + 3&times;/week strength</p>
+  </header>
+
+  <section>
+    <h2>Daily <span class="meta">every day &middot; 5 min</span></h2>
+    <div class="divider"></div>
+    <div class="grid">
+
+      <!-- Source: https://giphy.com/gifs/knees-to-chest-pars-defect-exercise-xT0BKFEuHklb5TZfj2 (by ePainAssist) -->
+      <article class="card">
+        <img src="gifs/knees-to-chest.gif" alt="Knees to Chest demonstration" loading="lazy">
+        <div class="body">
+          <p class="name">Knees to Chest</p>
+          <p class="reps">30s</p>
+        </div>
+      </article>
+
+      <!-- Source: GymVisual (provided by user, file 21784.gif) -->
+      <article class="card">
+        <img src="gifs/cat-cow.gif" alt="Cat-Cow demonstration" loading="lazy">
+        <div class="body">
+          <p class="name">Cat-Cow</p>
+          <p class="reps">10 reps</p>
+        </div>
+      </article>
+
+      <!-- Source: GymVisual (provided by user, file 21763.gif) -->
+      <article class="card">
+        <img src="gifs/couch-stretch.gif" alt="Couch Stretch demonstration" loading="lazy">
+        <div class="body">
+          <p class="name">Couch Stretch</p>
+          <p class="reps">60s per side</p>
+        </div>
+      </article>
+
+      <!-- Source: https://musclewiki.com/exercise/glute-bridge (mp4: male-Bodyweight-glute-bridge-side.mp4) -->
+      <article class="card">
+        <img src="gifs/glute-bridges.gif" alt="Glute Bridges demonstration" loading="lazy">
+        <div class="body">
+          <p class="name">Glute Bridges</p>
+          <p class="reps">15 reps</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>Strength <span class="meta">3&times;/week &middot; 15&ndash;20 min</span></h2>
+    <div class="divider"></div>
+    <div class="grid">
+
+      <!-- Source: https://musclewiki.com/exercise/dumbbell-goblet-squat (mp4: male-dumbbell-goblet-squat-side.mp4) -->
+      <article class="card">
+        <img src="gifs/goblet-squats.gif" alt="Goblet Squat demonstration" loading="lazy">
+        <div class="body">
+          <p class="name">Goblet Squats</p>
+          <p class="reps">3 &times; 10</p>
+        </div>
+      </article>
+
+      <!-- Source: https://musclewiki.com/exercise/dumbbell-romanian-deadlift (mp4: male-Dumbbells-dumbbell-romanian-deadlift-side.mp4) -->
+      <article class="card">
+        <img src="gifs/romanian-deadlifts.gif" alt="Romanian Deadlift demonstration" loading="lazy">
+        <div class="body">
+          <p class="name">Romanian Deadlifts</p>
+          <p class="reps">3 &times; 10</p>
+        </div>
+      </article>
+
+      <!-- Source: https://musclewiki.com/exercise/dumbbell-bulgarian-split-squat (mp4: male-Dumbbells-dumbbell-bulgarian-split-squat-side.mp4) -->
+      <article class="card">
+        <img src="gifs/bulgarian-split-squats.gif" alt="Bulgarian Split Squat demonstration" loading="lazy">
+        <div class="body">
+          <p class="name">Bulgarian Split Squats</p>
+          <p class="reps">3 &times; 8 per leg</p>
+        </div>
+      </article>
+
+      <!-- Source: https://musclewiki.com/exercise/elbow-side-plank (mp4: male-bodyweight-elbow-side-plank-side.mp4) -->
+      <article class="card">
+        <img src="gifs/side-plank.gif" alt="Side Plank demonstration" loading="lazy">
+        <div class="body">
+          <p class="name">Side Plank</p>
+          <p class="reps">2 &times; 30s per side</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+</body>
+</html>
